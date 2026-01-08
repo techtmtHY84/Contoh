@@ -1,0 +1,13 @@
+<h1>Menu</h1>
+
+<ul>
+  <% menus.forEach(menu => { %>
+    <li><%= menu.name %> - Rp <%= menu.price %></li>
+  <% }) %>
+</ul>
+
+<form method="post">
+  <input name="name" placeholder="Menu name" />
+  <input name="price" type="number" />
+  <button>Add</button>
+</form>
